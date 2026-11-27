@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Donate old computers and hardware to set up computer labs in rural village schools of Punjab.">
+  <title>Rural Village School Computer Lab Hardware Donation Campaign</title>
+  <link rel="icon" href="images/lab.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id ="top">
+
+  <!-- HEADER + NAVIGATION -->
+  <header>
+    <a class="logo" href="index.html">Digital Gaon</a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#schools">Schools</a>
+      <a href="#items">Items Needed</a>
+      <a href="#donate">Donate</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <button id="themeBtn" type="button">Dark mode</button>
+    </nav>
+  </header>
+
+  <!-- BANNER -->
+  <div id="banner">
+    <h1>Rural Village School Computer Lab Hardware Donation Campaign</h1>
+    <p>Give your old computers a new life in a village school.</p>
+    <a class="button" href="#donate">Donate Now</a>
+  </div>
+
+  <main>
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+      <div class="container">
+      <h2>About the Campaign</h2>
+      <div class="two-columns">
+      <img src="images/lab.svg" alt="Two computers in a village school lab" width="400" height="220">
+      <div>
+      <p>Many village schools in Punjab have no computers at all. Students never get to learn typing, Internet or coding.</p>
+      <p>This campaign collects <strong>old but working</strong> computers, monitors and other hardware from people and offices, and gives them to schools that need them.</p>
+      <h3>Our progress</h3>
+      <p>Computers donated: <span id="count">0</span> of 29</p>
+      <progress id="bar" value="0" max="29">0%</progress>
+      </div>
+      </div>
+          </div>
+    </section>
+
+    <!-- STATS CARDS -->
+    <section id="stats">
+      <div class="container">
+        <h2>The Need in Numbers</h2>
+        <div class="cards">
+          <div class="card"><span class="big">4</span><p>Schools waiting</p></div>
+          <div class="card"><span class="big">645</span><p>Students without computers</p></div>
+          <div class="card"><span class="big">29</span><p>Computers needed</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY IT MATTERS -->
+    <section id="why">
+      <div class="container">
+        <h2>Why Computers Matter</h2>
+        <div class="cards">
+          <div class="card"><h3>Learn Skills</h3><p>Typing, Internet and basic coding help students get jobs later.</p></div>
+          <div class="card"><h3>Equal Chance</h3><p>Village students get the same chance as city students.</p></div>
+          <div class="card"><h3>Less E-Waste</h3><p>Old working computers are reused and not thrown away.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCHOOLS TABLE -->
+    <section id="schools">
+      <div class="container">
+      <h2>Schools That Need Help</h2>
+      <label for="search">Search by school or district</label>
+      <input type="search" id="search" placeholder="Type here...">
+      <p id="noResult" hidden>No school found.</p>
+      <label for="district">Show schools from:</label>
+      <select id="district">
+        <option value="All">All districts</option>
+        <option>Kapurthala</option>
+        <option>Jalandhar</option>
+        <option>Hoshiarpur</option>
+        <option>Nawanshahr</option>
+      </select>
+      <br><br>
+      <table id="schoolTable">
+        <caption>List of schools and their needs</caption>
+        <tr>
+          <th>School</th>
+          <th>District</th>
+          <th>Students</th>
+          <th>Computers Needed</th>
+        </tr>
+        <tr>
+          <td>GPS Bhaini Mian Khan</td>
+          <td>Kapurthala</td>
+          <td>240</td>
+          <td>10</td>
+        </tr>
+        <tr>
+          <td>GMS Dhilwan Kalan</td>
+          <td>Jalandhar</td>
+          <td>180</td>
+          <td>8</td>
+        </tr>
+        <tr>
+          <td>GPS Nangal Khunga</td>
+          <td>Hoshiarpur</td>
+          <td>130</td>
+          <td>6</td>
+        </tr>
+        <tr>
+          <td>GPS Rahon Khurd</td>
+          <td>Nawanshahr</td>
+          <td>95</td>
+          <td>5</td>
+        </tr>
+      </table>
+          </div>
+    </section>
+
+    <!-- ITEMS LIST -->
+    <section id="items">
+      <div class="container">
+      <h2>What Can You Donate?</h2>
+      <ul>
+        <li>Desktop computers</li>
+        <li>Laptops</li>
+        <li>Monitors</li>
+        <li>Keyboard and mouse</li>
+        <li>UPS (power backup)</li>
+        <li>Router</li>
+      </ul>
+      <h3>How it works</h3>
+      <ol>
+        <li>Fill the donation form below.</li>
+        <li>Our team picks up the hardware.</li>
+        <li>Volunteers repair and clean it.</li>
+        <li>It is installed in the school lab.</li>
+      </ol>
+          </div>
+    </section>
+
+
+    <!-- QUOTES -->
+    <section id="voices">
+      <div class="container">
+        <h2>What People Say</h2>
+        <blockquote>"I gave my old laptop and it is now used by 30 students." <cite>- A donor</cite></blockquote>
+        <blockquote>"We never touched a computer before. Now we practice typing every day." <cite>- A student</cite></blockquote>
+      </div>
+    </section>
+
+    <!-- DONATION FORM -->
+    <section id="donate">
+      <div class="container">
+      <h2>Donate Hardware</h2>
+      <form id="donateForm">
+
+        <label for="name">Your name</label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <label for="phone">Mobile number</label>
+        <input type="tel" id="phone" placeholder="10 digit number">
+
+        <label for="email">Email (optional)</label>
+        <input type="email" id="email" placeholder="you@example.com">
+
+        <label for="item">Item</label>
+        <select id="item">
+          <option>Desktop</option>
+          <option>Laptop</option>
+          <option>Monitor</option>
+          <option>Keyboard and mouse</option>
+          <option>UPS</option>
+          <option>Router</option>
+        </select>
+
+        <label for="qty">Quantity</label>
+        <input type="number" id="qty" value="1" min="1" max="50">
+
+        <p>Condition</p>
+        <input type="radio" name="cond" id="working" value="Working" checked>
+        <label for="working" class="inline">Working</label>
+        <input type="radio" name="cond" id="repair" value="Needs small repair">
+        <label for="repair" class="inline">Needs small repair</label>
+
+        <label for="school">Donate to school</label>
+        <select id="school">
+          <option>Any school</option>
+          <option>GPS Bhaini Mian Khan</option>
+          <option>GMS Dhilwan Kalan</option>
+          <option>GPS Nangal Khunga</option>
+          <option>GPS Rahon Khurd</option>
+        </select>
+
+        <label for="address">Pickup address</label>
+        <textarea id="address" rows="3" placeholder="Village / city, district"></textarea>
+
+        <input type="checkbox" id="agree">
+        <label for="agree" class="inline">I agree to share my details for pickup</label>
+
+        <p id="message"></p>
+        <button type="submit">Submit Donation</button>
+      </form>
+          </div>
+    </section>
+
+    <!-- MY DONATIONS -->
+    <section id="history">
+      <div class="container">
+        <h2>My Donations</h2>
+        <p>Donations you made on this browser:</p>
+        <ul id="myList"></ul>
+        <button id="clearBtn" type="button">Clear list</button>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="container">
+        <h2>Frequently Asked Questions</h2>
+        <details>
+          <summary>Which computers can I donate?</summary>
+          <p>Any desktop or laptop that still works, or needs only a small repair.</p>
+        </details>
+        <details>
+          <summary>Do I have to bring the hardware?</summary>
+          <p>No. Our volunteers will pick it up from your address.</p>
+        </details>
+        <details>
+          <summary>Is my data safe?</summary>
+          <p>Please delete your personal files before donating. Our team also wipes every hard disk.</p>
+        </details>
+        <details>
+          <summary>Can I choose the school?</summary>
+          <p>Yes. Select a school in the donation form, or choose "Any school".</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="container">
+      <h2>Contact Us</h2>
+      <p>Email: <a href="mailto:help@digitalgaon.example">help@digitalgaon.example</a></p>
+      <p>Phone: 98765 43210</p>
+      <p>See which HTML, CSS and JS concepts we used: <a href="concept-map.html">Concept Map</a></p>
+          </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Rural Village School Computer Lab Donation Campaign. Made as a student project.</p>
+  </footer>
+
+  <a id="topBtn" href="#top">Top &uarr;</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
